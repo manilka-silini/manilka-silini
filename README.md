@@ -6,11 +6,13 @@ I learn best not by memorizing textbook definitions, but by questioning systems,
 
 ---
 
-### 🛠️ Tech Stack & Hands-On Focus
-* **Operating Systems & Servers:** Linux (Ubuntu), Windows Server (Active Directory, Domain Controllers), Virtualization (VMware, VirtualBox)
-* **Networking & Security:** TCP/IP, Subnetting, Routing & Switching, UEFI/Boot Architecture, System Troubleshooting
-* **Scripting & Automation:** PowerShell, Bash Scripting
-* **Technical Writing & Content:** Deep-dive infrastructure breakdowns and troubleshooting guides
+## 🛠️ Tech Stack & Hands-On Focus
+
+- **Cybersecurity & Linux Security:** Kali Linux, Privilege Separation (`root`, `sudo`, non-sudo), UID/GID & File Ownership Auditing, System Hardening (Least Privilege)
+- **Operating Systems & Servers:** Linux (Kali, Ubuntu), Windows Server (Active Directory, Domain Controllers), Virtualization (VMware, VirtualBox)
+- **Networking & Foundations:** TCP/IP, Subnetting, Routing & Switching, UEFI/Boot Architecture, System Troubleshooting
+- **Scripting & Automation:** Bash Scripting, PowerShell
+- **Technical Writing & Documentation:** Deep-dive infrastructure breakdowns, troubleshooting guides, and DevSecOps lab notes
 
 ---
 
